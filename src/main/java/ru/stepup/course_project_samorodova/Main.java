@@ -4,25 +4,22 @@ import java.io.File;
 import java.util.Scanner;
 
 public class Main {
-
     public static void main(String[] args) {
+        // Линия 1: через две Точки {1;3} и {5;8}
+        Point p1 = new Point(1, 3);
+        Point p2 = new Point(5, 8);
+        Line line1 = new Line(p1, p2);
 
-        Point coord1=new Point(1,3);
-        Point coord2=new Point(1,3);
-        Point coord3=new Point(5,8);
+        // Линия 2: через четыре числа (например, те же координаты)
+        Line line2 = new Line(1, 3, 5, 8);
 
-        System.out.println("Точка 1: " + coord1.toString());
-        System.out.println("Точка 2: " + coord2.toString());
-        System.out.println("Точка 3: " + coord3.toString());
+        // Линия 3: произвольная (например, от 0,0 до 3,4)
+        Line line3 = new Line(0, 0, 3, 4);
 
-        boolean comparison1 = coord1.equals(coord3);
-        boolean comparison2 = coord2.equals(coord3);
-        boolean comparison3 = coord1.equals(coord2);
-
-        System.out.println("Сравнение coord1 и coord3 (coord1.equals(coord3)): " + comparison1);
-        System.out.println("Сравнение coord2 и coord3 (coord2.equals(coord3)): " + comparison2);
-        System.out.println("Сравнение coord1 и coord2 (coord1.equals(coord2)): " + comparison3);
-
-
+        // Вывод результатов
+        System.out.println(line1.toString());
+        System.out.println("Длина линии 3: " + line3.getLength());
     }
 }
+
+
