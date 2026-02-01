@@ -1,25 +1,18 @@
 package ru.stepup.course_project_samorodova;
 
-import java.io.File;
-import java.util.Scanner;
-
 public class Main {
     public static void main(String[] args) {
-        // Линия 1: через две Точки {1;3} и {5;8}
-        Point p1 = new Point(1, 3);
-        Point p2 = new Point(5, 8);
-        Line line1 = new Line(p1, p2);
+        Fraction f1 = new Fraction(1, 3);
+        Fraction f2 = new Fraction(2, 5);
+        Fraction f3 = new Fraction(7, 8);
 
-        // Линия 2: через четыре числа (например, те же координаты)
-        Line line2 = new Line(1, 3, 5, 8);
+        // Расчет: f1 + f2 + f3 - 5
+        Fraction result = f1.sum(f2).sum(f3).minus(5);
 
-        // Линия 3: произвольная (например, от 0,0 до 3,4)
-        Line line3 = new Line(0, 0, 3, 4);
-
-        // Вывод результатов
-        System.out.println(line1.toString());
-        System.out.println("Длина линии 3: " + line3.getLength());
+        System.out.println("f1: " + f1);
+        System.out.println("f2: " + f2);
+        System.out.println("f3: " + f3);
+        System.out.println("Результат f1.sum(f2).sum(f3).minus(5): " + result);
     }
 }
-
 
